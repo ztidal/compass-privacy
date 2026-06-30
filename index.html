@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>隐私政策 / Privacy Policy - 3D风水罗盘软件</title>
+  <meta name="description" content="Privacy Policy for 3D风水罗盘软件 / 3D Feng Shui Compass, package com.ztidal.compass.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f7f3;
+      --panel: #ffffff;
+      --ink: #202124;
+      --muted: #5f6368;
+      --line: #d8d5ca;
+      --accent: #1f6f64;
+      --accent-2: #a35d16;
+      --soft: #eef5f2;
+      --shadow: 0 18px 42px rgba(32, 33, 36, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171917;
+        --panel: #20231f;
+        --ink: #eceee9;
+        --muted: #b7bbb2;
+        --line: #3a3e38;
+        --accent: #8fcfbe;
+        --accent-2: #e0a46a;
+        --soft: #243029;
+        --shadow: 0 18px 42px rgba(0, 0, 0, 0.32);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.68 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.18em;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: var(--panel);
+    }
+
+    .wrap {
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      padding: 48px 0 34px;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent-2);
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 840px;
+      font-size: clamp(2rem, 5vw, 4.2rem);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      max-width: 760px;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      margin-top: 28px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--line);
+      box-shadow: var(--shadow);
+    }
+
+    .meta-item {
+      min-width: 0;
+      padding: 16px;
+      background: var(--panel);
+    }
+
+    .meta-item span {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    .meta-item strong {
+      display: block;
+      overflow-wrap: anywhere;
+      font-size: 0.98rem;
+      line-height: 1.4;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      border-bottom: 1px solid var(--line);
+      background: color-mix(in srgb, var(--panel) 92%, transparent);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-inner {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      overflow-x: auto;
+      padding: 12px 0;
+      white-space: nowrap;
+    }
+
+    .nav-inner a {
+      display: inline-flex;
+      min-height: 36px;
+      align-items: center;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0 14px;
+      color: var(--ink);
+      text-decoration: none;
+      background: var(--panel);
+    }
+
+    main {
+      padding: 28px 0 64px;
+    }
+
+    section {
+      margin-top: 28px;
+      padding-top: 8px;
+    }
+
+    h2 {
+      margin: 22px 0 10px;
+      font-size: 1.58rem;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 1.08rem;
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 10px 0;
+    }
+
+    ul {
+      margin: 10px 0 16px;
+      padding-left: 1.35rem;
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    table {
+      width: 100%;
+      margin: 14px 0 20px;
+      border-collapse: collapse;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    th,
+    td {
+      padding: 12px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      width: 26%;
+      background: var(--soft);
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    tr:last-child th,
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .notice {
+      border: 1px solid var(--line);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      margin: 22px 0;
+      padding: 16px;
+      background: var(--panel);
+      box-shadow: var(--shadow);
+    }
+
+    .language-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 34px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 26px;
+      border-radius: 999px;
+      padding: 0 10px;
+      background: var(--soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0 36px;
+      color: var(--muted);
+      background: var(--panel);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 760px) {
+      .wrap {
+        width: min(100% - 24px, 1080px);
+      }
+
+      .hero {
+        padding: 34px 0 26px;
+      }
+
+      .meta-grid {
+        grid-template-columns: 1fr;
+      }
+
+      table,
+      tbody,
+      tr,
+      th,
+      td {
+        display: block;
+      }
+
+      th {
+        width: 100%;
+        border-bottom: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>3D风水罗盘软件</h1>
+      <p class="subtitle">本页面说明 3D风水罗盘软件如何处理本地设置、设备权限、广告与统计 SDK 相关数据。English version is included below.</p>
+      <div class="meta-grid" aria-label="App policy details">
+        <div class="meta-item">
+          <span>应用 / App</span>
+          <strong>3D风水罗盘软件 / 3D Feng Shui Compass</strong>
+        </div>
+        <div class="meta-item">
+          <span>包名 / Package</span>
+          <strong>com.ztidal.compass</strong>
+        </div>
+        <div class="meta-item">
+          <span>开发者 / Developer</span>
+          <strong>天津子汐科技有限公司</strong>
+        </div>
+        <div class="meta-item">
+          <span>更新时间 / Updated</span>
+          <strong>2026-06-30</strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav aria-label="Policy language navigation">
+    <div class="wrap nav-inner">
+      <a href="#zh">中文</a>
+      <a href="#en">English</a>
+      <a href="mailto:ztidal.com@google.com">ztidal.com@google.com</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section id="zh" lang="zh-CN">
+      <div class="language-title">
+        <span class="tag">中文</span>
+        <h2>隐私政策</h2>
+      </div>
+
+      <p><strong>生效日期：</strong>2026 年 6 月 30 日</p>
+      <p><strong>适用应用：</strong>3D风水罗盘软件（包名：com.ztidal.compass）</p>
+      <p><strong>开发者：</strong>天津子汐科技有限公司</p>
+      <p><strong>联系方式：</strong><a href="mailto:ztidal.com@google.com">ztidal.com@google.com</a></p>
+
+      <div class="notice">
+        <p>简要说明：本应用不提供用户注册或登录功能，也不运营用于保存用户内容的自有账号服务器。应用会在设备本地保存罗盘样式、解锁状态、设置偏好等信息；广告展示和使用统计由第三方 SDK 处理必要的数据。</p>
+      </div>
+
+      <h3>1. 我们是谁</h3>
+      <p>3D风水罗盘软件由天津子汐科技有限公司提供。我们重视用户隐私，并尽量只在实现罗盘展示、相机实景模式、广告展示、故障诊断和基础统计所需范围内处理数据。</p>
+
+      <h3>2. 我们不会直接收集的内容</h3>
+      <ul>
+        <li>我们不要求用户创建账号、提交姓名、身份证件、通讯录或精确住址。</li>
+        <li>我们不运营用于保存用户罗盘记录、照片、录音或聊天内容的自有云端服务。</li>
+        <li>相机画面主要用于应用内实景罗盘显示；开发者不会主动将相机画面或音频录音上传到自有服务器。</li>
+      </ul>
+
+      <h3>3. 本地保存的数据</h3>
+      <p>为保持应用体验，应用可能在设备本地保存以下信息：</p>
+      <table>
+        <tr>
+          <th>数据类型</th>
+          <td>罗盘样式、背景样式、显示方向、旋转锁定、首次打开状态、广告奖励解锁状态、应用设置偏好。</td>
+        </tr>
+        <tr>
+          <th>用途</th>
+          <td>恢复用户上次选择、展示已解锁内容、减少重复设置。</td>
+        </tr>
+        <tr>
+          <th>保存位置</th>
+          <td>主要保存在用户设备本地。卸载应用或清除应用数据通常会删除这些本地记录。</td>
+        </tr>
+      </table>
+
+      <h3>4. 设备权限与功能</h3>
+      <p>不同 Android 版本、设备厂商和 SDK 可能展示不同权限提示。应用可能涉及以下权限或设备能力：</p>
+      <table>
+        <tr>
+          <th>相机</th>
+          <td>用于实景罗盘/AR 视图，把罗盘叠加在实时画面上。开发者不会主动保存或上传相机画面到自有服务器。</td>
+        </tr>
+        <tr>
+          <th>传感器、方向与罗盘能力</th>
+          <td>用于计算方向、旋转角度和罗盘显示效果。相关数据主要用于当前设备上的实时展示。</td>
+        </tr>
+        <tr>
+          <th>麦克风</th>
+          <td>部分 Unity 或 SDK 构建可能包含录音权限声明。本应用不以录音功能为核心，也不会主动上传录音到开发者服务器。</td>
+        </tr>
+        <tr>
+          <th>网络、Wi-Fi 状态和设备信息</th>
+          <td>用于加载广告、基础统计、网络状态判断、SDK 初始化和兼容性处理。</td>
+        </tr>
+        <tr>
+          <th>存储</th>
+          <td>用于应用运行、SDK 缓存或兼容旧版本 Android 的文件访问。</td>
+        </tr>
+        <tr>
+          <th>位置相关权限</th>
+          <td>当前广告 SDK 配置中未授权 SDK 使用位置和电话状态；但由于历史兼容和第三方 SDK 清单合并，安装包可能仍包含粗略/精确位置权限声明。用户可在系统设置中管理权限。</td>
+        </tr>
+      </table>
+
+      <h3>5. 第三方 SDK</h3>
+      <p>为了提供广告、奖励广告解锁和基础使用统计，应用集成第三方 SDK。这些 SDK 可能根据其自身政策和用户授权处理设备标识、广告标识、Android ID、网络状态、设备型号、系统版本、应用使用事件、广告请求、广告展示、广告点击和崩溃/诊断信息。</p>
+      <table>
+        <tr>
+          <th>Pangle / 穿山甲广告 SDK</th>
+          <td>用于开屏广告、横幅广告、激励广告和广告聚合。相关隐私政策可查看 <a href="https://www.pangleglobal.com/privacy" rel="noopener">Pangle Privacy Policy</a> 和 <a href="https://www.csjplatform.com/privacy" rel="noopener">穿山甲平台隐私政策</a>。</td>
+        </tr>
+        <tr>
+          <th>TalkingData</th>
+          <td>用于基础应用统计和事件统计，帮助理解功能使用情况和排查问题。相关隐私政策可查看 <a href="https://www.talkingdata.com/privacy.jsp" rel="noopener">TalkingData Privacy Policy</a>。</td>
+        </tr>
+      </table>
+
+      <h3>6. 广告与个性化选择</h3>
+      <p>第三方广告 SDK 可能用于展示个性化或非个性化广告。用户可通过 Android 系统设置管理广告 ID、重置广告 ID、限制广告个性化，或在系统权限设置中关闭某些权限。关闭某些权限后，部分实景显示、广告加载或统计功能可能受影响。</p>
+
+      <h3>7. 数据共享</h3>
+      <p>我们不会将用户的姓名、身份证件、通讯录等个人资料出售给第三方。为实现广告展示、统计分析、反作弊、崩溃诊断和服务安全，第三方 SDK 可能按照其隐私政策处理和共享必要数据。</p>
+
+      <h3>8. 数据保存</h3>
+      <p>本地设置通常保存在设备中，直到用户清除应用数据或卸载应用。第三方 SDK 处理的数据由相应 SDK 服务商按照其隐私政策和适用法律保存。</p>
+
+      <h3>9. 未成年人</h3>
+      <p>本应用面向一般用户，不以 13 岁以下儿童为目标用户。若监护人认为儿童向我们提供了个人信息，请通过本政策中的联系方式联系我们。</p>
+
+      <h3>10. 用户权利与联系我们</h3>
+      <p>用户可在设备系统设置中管理权限、清除应用数据或卸载应用。如需咨询隐私问题、请求说明或反馈问题，请发送邮件至 <a href="mailto:ztidal.com@google.com">ztidal.com@google.com</a>。</p>
+
+      <h3>11. 政策更新</h3>
+      <p>如果应用功能、SDK、数据处理方式或法律要求发生变化，我们可能更新本政策。更新后会在本页面修改“更新时间”。</p>
+    </section>
+
+    <section id="en" lang="en">
+      <div class="language-title">
+        <span class="tag">English</span>
+        <h2>Privacy Policy</h2>
+      </div>
+
+      <p><strong>Effective date:</strong> June 30, 2026</p>
+      <p><strong>App:</strong> 3D Feng Shui Compass / 3D风水罗盘软件 (package: com.ztidal.compass)</p>
+      <p><strong>Developer:</strong> Tianjin Zixi Technology Co., Ltd. / 天津子汐科技有限公司</p>
+      <p><strong>Contact:</strong> <a href="mailto:ztidal.com@google.com">ztidal.com@google.com</a></p>
+
+      <div class="notice">
+        <p>Summary: The app does not provide account registration or login, and we do not operate a first-party server for storing user-created content. The app stores preferences and unlock states locally on the device. Advertising and basic analytics are handled by third-party SDKs.</p>
+      </div>
+
+      <h3>1. Who we are</h3>
+      <p>3D Feng Shui Compass is provided by Tianjin Zixi Technology Co., Ltd. We aim to process data only as needed to provide the compass experience, camera-based view, advertising, diagnostics, and basic usage analytics.</p>
+
+      <h3>2. Information we do not directly collect</h3>
+      <ul>
+        <li>We do not require users to create an account or provide names, government identifiers, contacts, or precise home addresses.</li>
+        <li>We do not operate a first-party cloud service for storing compass records, photos, recordings, or chat content.</li>
+        <li>Camera frames are used mainly for the in-app real-scene compass view. We do not intentionally upload camera frames or audio recordings to our own servers.</li>
+      </ul>
+
+      <h3>3. Data stored locally</h3>
+      <table>
+        <tr>
+          <th>Data</th>
+          <td>Compass style, background style, display direction, rotation lock, first-open state, rewarded-ad unlock state, and app preference settings.</td>
+        </tr>
+        <tr>
+          <th>Purpose</th>
+          <td>To restore the user's previous choices, show unlocked content, and reduce repeated setup.</td>
+        </tr>
+        <tr>
+          <th>Storage</th>
+          <td>Primarily on the user's device. Uninstalling the app or clearing app data usually removes these local records.</td>
+        </tr>
+      </table>
+
+      <h3>4. Device permissions and features</h3>
+      <table>
+        <tr>
+          <th>Camera</th>
+          <td>Used for the real-scene compass/AR view. We do not intentionally save or upload camera frames to our own servers.</td>
+        </tr>
+        <tr>
+          <th>Sensors, orientation, and compass capability</th>
+          <td>Used to calculate direction, rotation, and compass display. This data is mainly used in real time on the device.</td>
+        </tr>
+        <tr>
+          <th>Microphone</th>
+          <td>Some Unity or SDK builds may include an audio recording permission declaration. The app is not designed around recording audio, and we do not intentionally upload recordings to our own servers.</td>
+        </tr>
+        <tr>
+          <th>Network, Wi-Fi state, and device information</th>
+          <td>Used for advertising, basic analytics, network checks, SDK initialization, and compatibility handling.</td>
+        </tr>
+        <tr>
+          <th>Storage</th>
+          <td>Used for app operation, SDK cache, or compatibility with older Android versions.</td>
+        </tr>
+        <tr>
+          <th>Location-related permissions</th>
+          <td>The current advertising SDK configuration does not authorize SDK access to location or phone state. However, due to historical compatibility and third-party SDK manifest merging, the app package may still include coarse/fine location permission declarations. Users can manage permissions in Android system settings.</td>
+        </tr>
+      </table>
+
+      <h3>5. Third-party SDKs</h3>
+      <p>The app integrates third-party SDKs for ads, rewarded-ad unlocks, and basic analytics. These SDKs may process device identifiers, advertising identifiers, Android ID, network status, device model, operating system version, app usage events, ad requests, ad impressions, ad clicks, and crash/diagnostic information according to their own policies and user permissions.</p>
+      <table>
+        <tr>
+          <th>Pangle / CSJ Advertising SDK</th>
+          <td>Used for splash ads, banner ads, rewarded ads, and ad mediation. See the <a href="https://www.pangleglobal.com/privacy" rel="noopener">Pangle Privacy Policy</a> and <a href="https://www.csjplatform.com/privacy" rel="noopener">CSJ Platform Privacy Policy</a>.</td>
+        </tr>
+        <tr>
+          <th>TalkingData</th>
+          <td>Used for basic app analytics and event measurement to understand feature usage and diagnose issues. See the <a href="https://www.talkingdata.com/privacy.jsp" rel="noopener">TalkingData Privacy Policy</a>.</td>
+        </tr>
+      </table>
+
+      <h3>6. Advertising choices</h3>
+      <p>Third-party advertising SDKs may show personalized or non-personalized ads. Users can manage or reset the Android advertising ID, limit ad personalization, and manage app permissions in Android system settings. Disabling certain permissions may affect camera view, ad loading, or analytics functionality.</p>
+
+      <h3>7. Sharing</h3>
+      <p>We do not sell users' names, government identifiers, contacts, or similar personal records to third parties. Third-party SDKs may process and share necessary data for advertising, analytics, anti-fraud, diagnostics, and service security under their own privacy policies.</p>
+
+      <h3>8. Retention</h3>
+      <p>Local settings usually remain on the device until the user clears app data or uninstalls the app. Data processed by third-party SDKs is retained by the relevant providers according to their policies and applicable law.</p>
+
+      <h3>9. Children</h3>
+      <p>The app is intended for a general audience and is not directed to children under 13. If a parent or guardian believes a child has provided personal information to us, please contact us using the email above.</p>
+
+      <h3>10. Your rights and contact</h3>
+      <p>Users may manage permissions in system settings, clear app data, or uninstall the app. For privacy questions, requests, or feedback, contact us at <a href="mailto:ztidal.com@google.com">ztidal.com@google.com</a>.</p>
+
+      <h3>11. Changes to this policy</h3>
+      <p>We may update this policy if app features, SDKs, data practices, or legal requirements change. The "Updated" date on this page will reflect the latest revision.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 天津子汐科技有限公司. Privacy Policy for 3D风水罗盘软件 / 3D Feng Shui Compass.</p>
+    </div>
+  </footer>
+</body>
+</html>
